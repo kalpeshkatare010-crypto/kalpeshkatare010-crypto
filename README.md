@@ -1,4 +1,4 @@
-<img src="avatar.png" width="140" align="right" alt="Pixel avatar of Kalpesh">
+<img src="photo.png" width="150" align="right" alt="Kalpesh Katare">
 
 ### Hey, I'm Kalpesh 👋
 
